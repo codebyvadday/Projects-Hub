@@ -1,58 +1,83 @@
-.weather{
-   
-    height: 280px;
-    width: 100%;
-    background-color: yellowgreen;
-    margin: 40px;
-    text-align: center;
-    color: rgb(130, 2, 249);
-    font-size: 15px;
+/* Full screen center */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Poppins', sans-serif;
 }
 
-.weather .insert{
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-}
-.weather .insert input{
-    width: 200px;
-    height: 30px;
-    font-size: 20px;
-    color: rgb(130, 2, 249);
-    text-align: center;
-    margin-top: 10px;
-}
-.weather button{
-    font-size: 20px;
-    margin-top: 10px;
-     color: rgb(130, 2, 249);
-     background-color: whitesmoke;
-}
-.weather .data{
-    display: flex;
-    justify-content: center;
-   
-    flex-direction: column;
-    font-size: 18px;
+/* Card */
+.card {
+  padding: 30px 40px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+
+  text-align: center;
+  color: white;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
 }
 
-.theme-button{
-    color: blue;
-    background-color:aqua ;
-    text-align: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    font-size: 25px;
-}
-.theme-button button{
-    font-size: 25px;
-    position: relative;
-    bottom: 20px;
-    color: blue;
-    font-family: 'Times New Roman', Times, serif;
-    font-weight: bold;
-    background-color: bisque;
+/* Title */
+.title {
+  font-size: 28px;
+  margin-bottom: 10px;
 }
 
+/* Count number */
+.count {
+  font-size: 55px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Common button */
+.btn {
+  padding: 10px 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  background: #ff7eb3;
+  color: white;
+
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.btn:hover {
+  background: #ff4f91;
+  transform: scale(1.08);
+}
+
+/* Reset button */
+.reset-btn {
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  background: #00c9ff;
+  color: white;
+
+  transition: 0.3s;
+}
+
+.reset-btn:hover {
+  background: #0099cc;
+  transform: scale(1.08);
+}

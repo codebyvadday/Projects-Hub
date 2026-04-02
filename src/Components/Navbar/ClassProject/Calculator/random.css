@@ -1,0 +1,80 @@
+/* Card */
+.random-card {
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+
+  padding: 25px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+
+  text-align: center;
+  color: white;
+}
+
+/* Title */
+.random-card h2 {
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 13px;
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+/* Number Display */
+.number-box {
+  font-size: 40px;
+  font-weight: bold;
+
+  padding: 20px;
+  margin-bottom: 20px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+
+  animation: pop 0.3s ease;
+}
+
+/* Button */
+.random-card button {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  transition: 0.3s;
+}
+
+.random-card button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

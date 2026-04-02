@@ -1,38 +1,116 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* App Container */
 .App {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
   text-align: center;
+  padding: 20px;
 }
 
+/* Card UI (Main Box) */
+.App-header {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  padding: 40px 30px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+
+.App-header:hover {
+  transform: translateY(-5px);
+}
+
+/* Logo */
 .App-logo {
-  height: 40vmin;
-  pointer-events: none;
+  height: 100px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
 }
 
+.App-logo:hover {
+  transform: scale(1.1);
+}
+
+/* Title */
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Text */
+p {
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  background: #38bdf8;
+  color: black;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+}
+
+/* Link */
+.App-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.App-link:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+    animation: spin 10s linear infinite;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
+@keyframes spin {
   from {
     transform: rotate(0deg);
   }
   to {
     transform: rotate(360deg);
+  }
+}
+
+/* 🔥 Responsive */
+@media (max-width: 600px) {
+  .App-header {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .App-logo {
+    height: 80px;
   }
 }

@@ -1,28 +1,66 @@
-.app-container{
-    background-color: rgb(6, 6, 43);
-    width: 100vw;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    color: wheat;
-    font-size: 20px;
-    gap: 10px;
+/* Page */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  padding: 20px;
 }
-.app-container button{
-    font-size: 25px;
-    background-color: blue;
-    color: wheat;
-    border-radius: 10px;
-    width: 150px;
-    height: 50px;
+
+/* Card */
+.app-container div {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  border-radius: 20px;
+  padding: 30px;
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  transition: 0.3s;
 }
-.app-container div{
-    background-color: white;
-    width: 400px;
-    height: 200px;
-    text-align: center;
-    color: black;
-    border-radius: 50px;
+
+.app-container div:hover {
+  transform: translateY(-5px);
+}
+
+/* Title */
+.app-container h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+/* Text */
+.app-container p {
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.app-container button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: black;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.app-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(56,189,248,0.4);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .app-container div {
+    padding: 20px;
+  }
 }

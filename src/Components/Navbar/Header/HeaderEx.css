@@ -1,35 +1,85 @@
-body{
-    background-color: rgb(14, 219, 185);
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
 }
 
-.display{
-    width: 450px;
-    border:2px solid black;
-    height: 150px;
-   
-    display: flex;
-    background-color: whitesmoke;
-    margin: 30px;
-    border-radius: 100px;
-    padding: 10px;
+/* Background */
+body {
+  min-height: 100vh;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-.display img{
-    height: 120px;
-    width: 120px;
-    border-radius: 50%;
-    padding: 20px 20px 10px 0;
-}
-.display h2,h1{
-    display: inline;
-    align-items: center;
-    padding: 10px;
-    font-size: 40px;
-    color: rgb(3, 74, 255);
 
+/* Card */
+.display {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  transition: 0.3s;
 }
-.display p{
-   margin-left: 85px;
-   font-size: 25px;
-   
-   color: grey;
+
+.display:hover {
+  transform: translateY(-5px);
+}
+
+/* Profile Image */
+.display img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Text Container */
+.text {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Name */
+.text h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+}
+
+/* Subtitle */
+.text h2 {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 5px;
+}
+
+/* Description */
+.text p {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .display {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .display img {
+    width: 60px;
+    height: 60px;
+  }
 }
